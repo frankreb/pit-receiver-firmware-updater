@@ -2,10 +2,10 @@
   "format": 1,
   "hardware": "PIT-V4-G0B1",
   "chip_id": "0x467",
-  "version": "4.5.3",
-  "file": "pit-v4-4.5.3.bin",
+  "version": "4.5.4",
+  "file": "pit-v4-4.5.4.bin",
   "flash_address": "0x08000000",
-  "size": 115896,
-  "sha256": "a81cd2869f68a4cc6c97c05dd1fef472afdd2c8c9362e45c48017a3f33ba7b6b",
-  "crc32": "0x6977C7C2"
+  "size": 112708,
+  "sha256": "79eec29b4808048aff6ec6d4e8aaaff1875604eddc5b65790a7567ab994af94b",
+  "crc32": "0x18AEB5DD"
 }
